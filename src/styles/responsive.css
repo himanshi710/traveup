@@ -1,0 +1,124 @@
+@media (max-width: 1000px) {
+  .destination-grid,
+  .package-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .why-image img {
+    height: 450px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding: 70px 0;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    padding: 25px 4%;
+    background: white;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 720px;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .hero-stats {
+    gap: 25px;
+  }
+
+  .hero-stats strong {
+    font-size: 21px;
+  }
+
+  .hero-stats span {
+    font-size: 12px;
+  }
+
+  .search-section {
+    margin-top: 0;
+    padding: 25px 0;
+    background: #f4f8f8;
+  }
+
+  .search-box {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .destination-grid,
+  .package-grid,
+  .testimonial-grid,
+  .features-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-card,
+  .destination-card img {
+    min-height: 350px;
+    height: 350px;
+  }
+
+  .why-layout {
+    gap: 35px;
+  }
+
+  .why-image img {
+    height: 350px;
+  }
+
+  .package-bottom {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .package-bottom .primary-btn {
+    width: 100%;
+  }
+
+  .cta-box {
+    padding: 60px 20px;
+  }
+}
